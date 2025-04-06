@@ -1,0 +1,44 @@
+.game-list {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background-color: #1e1e2f; /* Darker background for the list */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+}
+
+.game-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  background-color: #2a2a3d; /* Slightly lighter background for items */
+  color: #e0e0e0; /* Light text color */
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.game-list-item:hover {
+  background-color: #3a3a4f; /* Highlight on hover */
+  transform: translateY(-2px); /* Slight lift effect */
+}
+
+.no-games {
+  text-align: center;
+  padding: 10px;
+  background-color: #2a2a3d; /* Consistent with item background */
+  color: #e0e0e0; /* Light text */
+  border-radius: 8px;
+  font-style: italic;
+  opacity: 0.8; /* Subtle transparency for emphasis */
+}
+
+.game-list-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f8f9fa; /* Bright text for title */
+  margin-bottom: 1rem;
+  text-align: center;
+  border-bottom: 2px solid #3a3a4f; /* Underline for separation */
+  padding-bottom: 0.5rem;
+}

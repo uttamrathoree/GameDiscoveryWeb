@@ -1,0 +1,51 @@
+/* Apply grid layout to the container */
+.game-card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  gap: 50px; /* Increased gap between cards */
+  padding: 16px;
+  background-color: #121212; /* Dark background for the container */
+}
+
+/* Dark theme for game cards */
+.game-card {
+  background-color: #1e1e1e; /* Dark background for cards */
+  color: #ffffff; /* Light text color */
+  height: 100%;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #333; /* Subtle border for contrast */
+}
+
+.game-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); /* Adjust shadow for dark theme */
+}
+
+/* Adjust other elements for dark theme */
+.rating-badge {
+  background-color: rgba(255, 255, 255, 0.1); /* Light badge background */
+  color: #ffffff;
+}
+
+.bookmark-btn {
+  background-color: rgba(255, 255, 255, 0.1); /* Light button background */
+  color: #ffffff;
+}
+
+.bookmark-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.bookmark-btn.active {
+  color: #007bff;
+}
+
+.game-title {
+  color: #ffffff; /* Ensure title is readable */
+}
+
+.game-released {
+  color: #aaaaaa; /* Subtle text color for release date */
+}

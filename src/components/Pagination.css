@@ -1,0 +1,44 @@
+/* Pagination.css */
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+  background-color: #1e1e1e; /* Dark gray background */
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* Subtle shadow for depth */
+}
+
+.pagination button {
+  background-color: #333; /* Darker gray for buttons */
+  color: #fff; /* White text */
+  border: 1px solid #444; /* Subtle border */
+  padding: 10px 14px;
+  margin: 0 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.pagination button:hover {
+  background-color: #555; /* Slightly lighter gray on hover */
+  color: #32CD32; /* Light green text on hover */
+  transform: scale(1.05); /* Slight zoom effect */
+}
+
+.pagination button:disabled {
+  background-color: #2a2a2a; /* Dark gray for disabled buttons */
+  color: #777; /* Gray text */
+  cursor: not-allowed;
+  opacity: 0.6; /* Reduced opacity for disabled state */
+}
+
+.pagination .active {
+  background-color: #32CD32; /* Light green for active button */
+  color: #000; /* Black text */
+  font-weight: bold;
+  border: 2px solid #32CD32; /* Light green border */
+  box-shadow: 0 0 8px #32CD32; /* Glow effect for active button */
+}

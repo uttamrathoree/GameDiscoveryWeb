@@ -1,0 +1,21 @@
+.search-container {
+  flex-grow: 1;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.search-input {
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  background-color: #333; /* Dark background for input */
+  color: #fff; /* Light text color */
+  border: 1px solid #555; /* Subtle border for input */
+}
+
+.input-group-text {
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  background-color: #444; /* Darker background for text */
+  color: #fff; /* Light text color */
+  border: 1px solid #555; /* Subtle border for text */
+}
